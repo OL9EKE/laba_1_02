@@ -21,7 +21,7 @@ int main()
 		return 1;
 	}
 
-Perimetr = a + b + c;
+Perimetr = a + b + c;//Периметр
 PoluPerimetr = (a + b + c) / 2;
 Ploshad = sqrt(PoluPerimetr * (PoluPerimetr - a) * (PoluPerimetr - b) * (PoluPerimetr - c));
 
